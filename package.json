@@ -1,0 +1,27 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild speed-insights.js --bundle --format=esm --outfile=speed-insights.bundle.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nslpitak21-droid/santa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nslpitak21-droid/santa/issues"
+  },
+  "homepage": "https://github.com/nslpitak21-droid/santa#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
